@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Truth or Dare — Friends Edition</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            T<span>/</span>D
+        </div>
+
+        <div class="nav-links">
+
+            <a href="#home">
+                Home
+            </a>
+
+            <a href="#how">
+                How To Play
+            </a>
+
+            <a href="#game">
+                Game
+            </a>
+
+        </div>
+
+        <a href="#game" class="nav-play">
+            PLAY NOW
+        </a>
+
+    </nav>
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-glow glow-one"></div>
+        <div class="hero-glow glow-two"></div>
+
+        <div class="hero-content">
+
+            <p class="eyebrow">
+                FRIENDS EDITION • 2026
+            </p>
+
+            <h1 class="hero-title">
+
+                TRUTH
+
+                <span>
+                    OR
+                </span>
+
+                DARE
+
+            </h1>
+
+            <p class="hero-description">
+
+                The ultimate party game for friends,
+                crazy questions and unforgettable moments.
+
+            </p>
+
+            <a href="#game" class="hero-button">
+
+                START PLAYING
+
+                <span>
+                    →
+                </span>
+
+            </a>
+
+        </div>
+
+        <div class="scroll-text">
+            SCROLL TO PLAY ↓
+        </div>
+
+    </section>
+
+
+    <!-- ================= MARQUEE ================= -->
+
+    <section class="marquee-section">
+
+        <div class="marquee marquee-one">
+
+            <div>
+                TRUTH • DARE • FRIENDS • CHAOS • FUN •
+                TRUTH • DARE • FRIENDS • CHAOS • FUN •
+            </div>
+
+        </div>
+
+        <div class="marquee marquee-two">
+
+            <div>
+                NO LIMITS • JUST ANSWER • TAKE THE DARE •
+                MAKE MEMORIES • NO LIMITS • JUST ANSWER •
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= HOW TO PLAY ================= -->
+
+    <section class="how-section" id="how">
+
+        <p class="section-label">
+            01 — HOW IT WORKS
+        </p>
+
+        <h2 class="section-title">
+
+            PLAY IT.
+
+            <span>
+                YOUR WAY.
+            </span>
+
+        </h2>
+
+
+        <div class="steps">
+
+            <!-- STEP 1 -->
+
+            <div class="step-card">
+
+                <div class="step-number">
+                    01
+                </div>
+
+                <div>
+
+                    <h3>
+                        ADD PLAYERS
+                    </h3>
+
+                    <p>
+                        Add everyone who's playing.
+                        The more friends, the more chaos.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- STEP 2 -->
+
+            <div class="step-card">
+
+                <div class="step-number">
+                    02
+                </div>
+
+                <div>
+
+                    <h3>
+                        SPIN
+                    </h3>
+
+                    <p>
+                        Spin the bottle and find out
+                        who's taking the next turn.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- STEP 3 -->
+
+            <div class="step-card">
+
+                <div class="step-number">
+                    03
+                </div>
+
+                <div>
+
+                    <h3>
+                        DO IT
+                    </h3>
+
+                    <p>
+                        Choose Truth or Dare and
+                        complete the challenge.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= GAME ================= -->
+
+    <section class="game-section" id="game">
+
+
+        <!-- GAME HEADER -->
+<!-- ================= GAME MODE ================= -->
+
+<div class="multiplayer-mode">
+
+    <p class="mode-label">
+        CHOOSE GAME MODE
+    </p>
+
+    <div class="mode-buttons">
+
+        <button
+            class="mode-button online-mode"
+            onclick="showOnlineMenu()"
+        >
+            <span class="mode-icon">🌐</span>
+
+            <strong>ONLINE MULTIPLAYER</strong>
+
+            <small>
+                Play with friends anywhere
+            </small>
+        </button>
+
+
+        <button
+            class="mode-button local-mode"
+            onclick="showLocalGame()"
+        >
+            <span class="mode-icon">👥</span>
+
+            <strong>PLAY LOCAL</strong>
+
+            <small>
+                Play together on one device
+            </small>
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= ONLINE MENU ================= -->
+
+<div
+    id="onlineMenu"
+    class="online-menu"
+    style="display: none;"
+>
+
+    <div class="online-header">
+
+        <p class="section-label">
+            ONLINE MULTIPLAYER
+        </p>
+
+        <h2>
+            PLAY WITH
+            <span>FRIENDS.</span>
+        </h2>
+
+        <p>
+            Create a room or join your friend's room.
+        </p>
+
+    </div>
+
+
+    <div class="online-actions">
+
+
+        <!-- CREATE ROOM -->
+
+        <div class="room-option">
+
+            <div class="room-icon">
+                ✨
+            </div>
+
+            <h3>
+                CREATE ROOM
+            </h3>
+
+            <p>
+                Host a new game and invite your friends.
+            </p>
+
+            <button
+                class="room-button"
+                onclick="showCreateRoom()"
+            >
+                CREATE ROOM →
+            </button>
+
+        </div>
+
+
+        <!-- JOIN ROOM -->
+
+        <div class="room-option">
+
+            <div class="room-icon">
+                🔗
+            </div>
+
+            <h3>
+                JOIN ROOM
+            </h3>
+
+            <p>
+                Enter a room code to join your friends.
+            </p>
+
+            <button
+                class="room-button"
+                onclick="showJoinRoom()"
+            >
+                JOIN ROOM →
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= CREATE ROOM ================= -->
+
+<!-- ================= CREATE ROOM ================= -->
+
+<div
+    id="createRoom"
+    class="room-panel"
+    style="display: none;"
+>
+
+    <button
+        class="back-button"
+        onclick="backToOnlineMenu()"
+    >
+        ← BACK
+    </button>
+
+    <p class="section-label">
+        HOST GAME
+    </p>
+
+    <h2>
+        CREATE YOUR
+        <span>ROOM.</span>
+    </h2>
+
+    <!-- HOST NAME -->
+
+    <div id="hostSetup">
+
+        <input
+            type="text"
+            id="hostName"
+            class="room-input"
+            placeholder="ENTER YOUR NAME..."
+            autocomplete="off"
+        >
+
+        <button
+            class="room-main-button"
+            onclick="createRoom()"
+        >
+            CREATE ROOM
+        </button>
+
+    </div>
+
+
+    <!-- ROOM LOBBY -->
+
+    <div
+        id="hostLobby"
+        style="display: none;"
+    >
+
+        <p class="lobby-status">
+            ROOM CREATED ✓
+        </p>
+
+        <div class="room-code-box">
+
+            <small>
+                ROOM CODE
+            </small>
+
+            <strong id="generatedRoomCode">
+                X7K92
+            </strong>
+
+            <button
+                class="copy-code-button"
+                onclick="copyRoomCode()"
+            >
+                COPY CODE
+            </button>
+
+        </div>
+
+
+        <p class="share-text">
+            Share this code with your friends
+        </p>
+
+
+        <div class="lobby-players">
+
+            <div class="lobby-title">
+                PLAYERS
+            </div>
+
+            <div id="hostPlayerList">
+
+                <!-- players appear here -->
+
+            </div>
+
+        </div>
+
+
+        <p class="waiting-text">
+            ⏳ Waiting for players...
+        </p>
+
+
+        <button
+            class="room-main-button"
+            onclick="startOnlineGame()"
+        >
+            START GAME →
+        </button>
+
+    </div>
+
+</div>
+<!-- ================= JOIN ROOM ================= -->
+
+<!-- ================= JOIN ROOM ================= -->
+
+<div
+    id="joinRoom"
+    class="room-panel"
+    style="display: none;"
+>
+
+    <button
+        class="back-button"
+        onclick="backToOnlineMenu()"
+    >
+        ← BACK
+    </button>
+
+    <p class="section-label">
+        JOIN GAME
+    </p>
+
+    <h2>
+        JOIN YOUR
+        <span>FRIENDS.</span>
+    </h2>
+
+
+    <!-- JOIN FORM -->
+
+    <div id="joinSetup">
+
+        <input
+            type="text"
+            id="joinName"
+            class="room-input"
+            placeholder="ENTER YOUR NAME..."
+            autocomplete="off"
+        >
+
+        <input
+            type="text"
+            id="roomCode"
+            class="room-input"
+            placeholder="ENTER ROOM CODE..."
+            maxlength="6"
+            autocomplete="off"
+        >
+
+        <button
+            class="room-main-button"
+            onclick="joinRoom()"
+        >
+            JOIN ROOM
+        </button>
+
+    </div>
+
+
+    <!-- JOINED LOBBY -->
+
+    <div
+        id="joinLobby"
+        style="display: none;"
+    >
+
+        <p class="lobby-status">
+            JOINED ROOM ✓
+        </p>
+
+        <div class="joined-code">
+            ROOM CODE:
+            <strong id="joinedRoomCode">
+                X7K92
+            </strong>
+        </div>
+
+
+        <div class="lobby-players">
+
+            <div class="lobby-title">
+                PLAYERS
+            </div>
+
+            <div id="joinPlayerList">
+
+                <!-- players appear here -->
+
+            </div>
+
+        </div>
+
+
+        <button
+            class="ready-button"
+            onclick="toggleReady()"
+        >
+            READY ✓
+        </button>
+
+    </div>
+
+</div>
+        <div class="game-header">
+
+            <p class="section-label">
+                02 — LET'S PLAY
+            </p>
+
+            <h2 class="game-heading">
+                YOUR TURN.
+            </h2>
+
+            <p class="game-subtitle">
+                Add your friends and let the chaos begin.
+            </p>
+
+        </div>
+
+
+        <!-- ================= ADD PLAYERS ================= -->
+
+        <div class="player-area">
+
+            <div class="input-wrapper">
+
+                <input
+                    type="text"
+                    id="playerInput"
+                    placeholder="ENTER PLAYER NAME..."
+                    autocomplete="off"
+                >
+
+                <button
+                    onclick="addPlayer()"
+                    class="add-button"
+                >
+                    ADD +
+                </button>
+
+            </div>
+
+
+            <div
+                id="playerList"
+                class="player-list"
+            ></div>
+
+        </div>
+
+
+        <!-- ================= GAME CARD ================= -->
+
+        <div class="game-card">
+
+
+            <!-- CARD HEADER -->
+
+            <div class="game-card-top">
+
+                <span class="game-status">
+                    ● LIVE GAME
+                </span>
+
+                <span class="round-label">
+                    FRIENDS EDITION
+                </span>
+
+            </div>
+           <div id="hostSpiceSection" class="spice-section">
+
+    <p class="spice-label">
+        CHOOSE YOUR SPICE LEVEL
+    </p>
+
+    <div class="spice-options">
+
+            <button
+                class="spice-option active"
+                data-level="mild"
+                onclick="selectSpice('mild')"
+            >
+                <span>🌱</span>
+                <strong>MILD</strong>
+                <small>Fun & Friendly</small>
+            </button>
+
+            <button
+                class="spice-option"
+                data-level="medium"
+                onclick="selectSpice('medium')"
+            >
+                <span>🌶️</span>
+                <strong>MEDIUM</strong>
+                <small>Getting Interesting</small>
+            </button>
+
+            <button
+                class="spice-option"
+                data-level="hot"
+                onclick="selectSpice('hot')"
+            >
+                <span>🌶️🌶️</span>
+                <strong>HOT</strong>
+                <small>Things Get Wild</small>
+            </button>
+
+            <button
+                class="spice-option"
+                data-level="extreme"
+                onclick="selectSpice('extreme')"
+            >
+                <span>🔥</span>
+                <strong>EXTREME</strong>
+                <small>No Holding Back</small>
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+            <!-- ================= BOTTLE GAME ================= -->
+
+            <div class="bottle-game">
+
+                <div
+                    class="bottle-circle"
+                    id="bottleCircle"
+                >
+
+
+                    <!-- PLAYERS -->
+
+                  
+
+<div
+    id="bottlePlayers"
+    class="bottle-players"
+>
+</div>
+                    
+
+
+
+                    <!-- BOTTLE -->
+
+                    <div
+                        class="bottle"
+                        id="bottle"
+                    >
+
+                        <div class="bottle-body"></div>
+
+                        <div class="bottle-neck"></div>
+
+                        <div class="bottle-cap"></div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SPIN BUTTON -->
+
+               <button 
+    id="spinButton"
+    class="spin-button" 
+    onclick="spinBottle()" 
+>
+    🍾 SPIN THE BOTTLE
+</button>
+
+            </div>
+
+
+            <!-- ================= SELECTED PLAYER ================= -->
+
+            <div class="turn-area">
+
+                <p class="turn-label">
+                    SELECTED PLAYER
+                </p>
+
+                <h2 id="currentPlayer">
+                    SPIN THE BOTTLE
+                </h2>
+
+            </div>
+
+
+            <!-- ================= TRUTH / DARE ================= -->
+
+            <div class="choice-buttons">
+
+
+                <!-- TRUTH -->
+
+                <button
+                    class="choice truth"
+                    onclick="playGame('truth')"
+                >
+
+                    <span class="choice-small">
+                        01
+                    </span>
+
+                    <strong>
+                        TRUTH
+                    </strong>
+
+                    <span class="choice-arrow">
+                        ↗
+                    </span>
+
+                </button>
+
+
+                <!-- DARE -->
+
+                <button
+                    class="choice dare"
+                    onclick="playGame('dare')"
+                >
+
+                    <span class="choice-small">
+                        02
+                    </span>
+
+                    <strong>
+                        DARE
+                    </strong>
+
+                    <span class="choice-arrow">
+                        ↗
+                    </span>
+
+                </button>
+
+
+            </div>
+
+
+            <!-- ================= QUESTION ================= -->
+
+            <div
+                id="questionBox"
+                class="question-box"
+            >
+
+                <div class="question-mark">
+                    ?
+                </div>
+
+                <p id="question">
+
+                    Spin the bottle to choose
+                    a player.
+
+                </p>
+
+            </div>
+
+
+            <!-- ================= NEXT ================= -->
+
+            <button
+    class="next"
+    onclick="spinAgain()"
+>
+    SPIN AGAIN
+    <span>
+        ↻
+    </span>
+</button>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ABOUT ================= -->
+
+    <section class="about-section">
+
+        <p class="section-label">
+            03 — THE EXPERIENCE
+        </p>
+
+        <h2 class="about-title">
+
+            MAKE
+
+            <span>
+                MEMORIES.
+            </span>
+
+        </h2>
+
+        <p class="about-text">
+
+            No complicated rules. No boring moments.
+            Just your friends, random questions,
+            ridiculous challenges and stories you'll
+            remember forever.
+
+        </p>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-logo">
+
+            TRUTH
+            <span>
+                /
+            </span>
+            DARE
+
+        </div>
+
+        <p>
+            Made for friends. Built for chaos.
+        </p>
+
+        <a href="#home">
+            BACK TO TOP ↑
+        </a>
+
+    </footer>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
